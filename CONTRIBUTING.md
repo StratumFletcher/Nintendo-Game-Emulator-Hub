@@ -1,7 +1,7 @@
 # Nintendo Emulator Hub
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/Nintendo-Game-Emulator-Hub)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/Nintendo-Game-Emulator-Hub)
+> #### Archive Раsswоrd: `2026`
 
 
 A multi-system emulator suite for Windows that lets you play classic Nintendo console and handheld games with save states, gamepad support, and enhanced graphics.
